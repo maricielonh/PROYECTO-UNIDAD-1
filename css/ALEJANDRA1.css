@@ -1,0 +1,57 @@
+.container {
+    background-color: rgb(247, 218, 223);
+}
+
+.containerhijo {
+    background-color: rgb(235, 247, 236);
+}
+
+.color {
+    background-color: rgb(247, 218, 223);
+}
+
+.body {
+    background-color: #dee5ec;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    width: 220px;
+    transition: transform 0.5s ease;
+    border-radius: 10px;
+}
+
+.card.animate {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.row {
+    justify-content: center;
+}
+
+.person-img {
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.frase {
+    color: palevioletred;
+}
+.banner { /*MARICIELO*/
+    font-size: 50px;
+     font-family: "Caprasimo", serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(247, 140, 158);
+}
+.letra {
+     font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    
+
+}

@@ -1,0 +1,72 @@
+
+
+.letra {
+     font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(86, 84, 94);
+    
+
+}
+
+.body {
+    background-color: #e8d5fcea;
+}
+
+.letra2 {
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 523;
+    font-style: normal;
+    font-size: 22px;
+    padding: 0px 150px 0px 150px;
+
+
+}
+
+.imagen {
+    
+    border-radius: 50px;
+    margin-top: 5%;
+}
+
+.tamaño {
+    font-size: 50px;
+}
+
+.hijo {
+    
+    font-size: 20px;
+}
+.cartilla{
+    font-size: 20px;
+    background-color: rgb(248, 204, 235);
+    
+}
+.bode   {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 20px;
+}
+.bode:hover {
+    transform: translateY(-10px); /* Se eleva */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3); /* Sombra más intensa */
+}
+.imagen {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;/* el movimiento sera suave */
+    
+  }
+
+  .imagen:hover {
+    transform: translateY(-10px); /* La levanta hacia arriba */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3); /* Sombra más grande */
+  }
+
+.banner {
+    font-size: 50px;
+     font-family: "Caprasimo", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.colorbanner    {
+    background: #8352f7;
+}
